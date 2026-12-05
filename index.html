@@ -6,19 +6,57 @@
 <style>
 :root{--bg:#0b0d12;--panel:#141923;--panel2:#1b2330;--line:#293344;--text:#f4f7fb;--muted:#9aa8ba;--accent:#8b7cff;--accent2:#51d6bd;--radius:18px}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#20203b 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;border:0;color:inherit}.app{max-width:1180px;margin:auto;padding:22px 18px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#9b83ff,#48d7c0);display:grid;place-items:center;color:#111;font-size:22px;font-weight:900}.brand h1{font-size:19px;margin:0;letter-spacing:-.4px}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.pill{border:1px solid #344254;background:#151d29;border-radius:99px;padding:7px 11px;color:#b7c5d5;font-size:11px;white-space:nowrap}.hero{margin:8px 0 20px}.hero h2{font-size:clamp(25px,5vw,38px);letter-spacing:-1.2px;margin:0 0 6px}.hero p{color:var(--muted);margin:0;max-width:680px}.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(300px,.85fr);gap:18px}.panel{background:linear-gradient(180deg,#171e2a,#121720);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:0 18px 50px #0003}.panelhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.panelhead h3{font-size:14px;margin:0}.sub{font-size:11px;color:var(--muted)}.stage{min-height:390px;border:1px dashed #3a4659;border-radius:15px;background:#0c1119;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}.empty{text-align:center;padding:28px;max-width:340px}.uploadicon{width:58px;height:58px;margin:0 auto 13px;border-radius:18px;background:#25243f;display:grid;place-items:center;font-size:27px}.empty h3{margin:0 0 5px;font-size:17px}.empty p{color:var(--muted);font-size:13px;margin:0 0 16px}.primary{background:linear-gradient(110deg,#927cff,#6d83ff);padding:11px 16px;border-radius:12px;font-weight:700;color:white;box-shadow:0 8px 22px #756cff30}.secondary{background:#252f3d;border:1px solid #3a4759;padding:9px 12px;border-radius:10px;color:#e6edf7}.stage img{display:none;max-width:100%;max-height:570px;object-fit:contain}.stage.has-image{border-style:solid}.stage.has-image img{display:block}.stage.has-image .empty{display:none}.canvasnote{position:absolute;bottom:10px;left:10px;background:#090d14cc;border:1px solid #ffffff20;padding:5px 8px;border-radius:8px;color:#c5d0df;font-size:10px;display:none}.stage.has-image .canvasnote{display:block}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.actions button{font-size:12px}.control{margin:15px 0}.control label{display:flex;justify-content:space-between;color:#dbe4ef;font-size:12px;margin-bottom:8px}.control output{color:var(--accent2);font-variant-numeric:tabular-nums}input[type=range]{width:100%;accent-color:#9382ff}.prompt{width:100%;min-height:102px;resize:vertical;background:#0c121b;border:1px solid #354154;border-radius:12px;color:white;padding:12px;outline:none}.prompt:focus{border-color:#9182ff}.hint{color:var(--muted);font-size:11px;margin:7px 0 0}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.chip{background:#222c3a;border:1px solid #354256;color:#dce6f3;padding:7px 10px;border-radius:99px;font-size:11px}.chip:active,.chip.active{border-color:#8c7cff;background:#302b51}.wide{width:100%;margin-top:13px}.status{font-size:11px;color:#aebbd0;margin-top:10px;min-height:18px}.divider{height:1px;background:var(--line);margin:17px 0}.filters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.filter{border:1px solid #354154;background:#101722;border-radius:11px;padding:9px 5px;color:#dce5f0;font-size:11px}.filter.active{border-color:#8c7cff;background:#292544}.filter span{display:block;font-size:19px;margin-bottom:3px}.notice{margin-top:17px;border:1px solid #5b4c2d;background:#292316;border-radius:13px;padding:12px;color:#e8d9b8;font-size:11px}.notice b{color:#ffe6a8}.footer{color:#748196;font-size:10px;text-align:center;margin-top:22px}.filepick{position:absolute!important;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:2}.uploadwrap{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden}.uploadwrap .primary{pointer-events:none}
+
+.usage-panel{margin:0 0 18px;background:linear-gradient(115deg,#171d2b,#121923);border:1px solid #344052;border-radius:var(--radius);padding:15px 17px;box-shadow:0 12px 35px #0002}
+.usage-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.usage-title{font-size:13px;font-weight:800;letter-spacing:.35px}
+.usage-meta{font-size:10px;color:var(--muted)}
+.usage-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.usage-stat{background:#0d141e;border:1px solid #293648;border-radius:11px;padding:10px 12px;min-width:0}
+.usage-stat span{display:block;color:var(--muted);font-size:10px;margin-bottom:4px}
+.usage-stat strong{font-size:16px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.usage-track{height:10px;background:#273244;border-radius:99px;overflow:hidden;margin:12px 0 7px}
+.usage-fill{height:100%;width:0%;background:linear-gradient(90deg,#8b7cff,#51d6bd);border-radius:99px;transition:width .3s ease}
+.usage-bottom{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:10px}
+.usage-refresh{background:#252f3d;border:1px solid #3a4759;border-radius:9px;padding:7px 10px;font-size:10px;color:#e6edf7}
+.usage-refresh:disabled{opacity:.6;cursor:wait}
+.usage-warning{margin-top:10px;padding:9px 11px;border:1px solid #69562e;background:#292316;border-radius:10px;color:#f1d99b;font-size:11px;line-height:1.45}
+.usage-models{margin-top:11px;border-top:1px solid #293648;padding-top:10px}
+.usage-model-title{font-size:11px;font-weight:800;color:#dce6f3;margin-bottom:7px}
+.usage-model-list{display:grid;gap:6px}
+.usage-model-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:#0d141e;border:1px solid #293648;border-radius:9px;padding:8px 10px;font-size:10px;color:#cbd6e4}
+.usage-model-row strong{font-size:10px;color:#fff;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.usage-stats{grid-template-columns:1fr 1fr}.usage-stat strong{font-size:14px}}
+
 @media(max-width:800px){.layout{grid-template-columns:1fr}.stage{min-height:280px}.top{align-items:flex-start}.app{padding:16px 12px 34px}.panel{padding:13px}}
 </style></head>
 <body><main class="app">
 <header class="top"><div class="brand"><div class="logo">✦</div><div><h1>AI Photo Studio</h1><p>Your creative editing workspace</p></div></div><span class="pill">BROWSER EDITION · V1</span></header>
 <section class="hero"><h2>Make every photo <span style="color:#a99aff">feel different.</span></h2><p>Upload a photo, adjust the look, compare your edit and save it. Your image stays in this browser session.</p></section>
+<section class="usage-panel" aria-label="AI usage monitor">
+  <div class="usage-top">
+    <div><div class="usage-title">☁️ AI USAGE MONITOR</div><div class="usage-meta" id="usageState">Connecting to Cloudflare usage endpoint…</div></div>
+    <button class="usage-refresh" id="usageRefresh" type="button">↻ Refresh</button>
+  </div>
+  <div class="usage-stats">
+    <div class="usage-stat"><span>Neurons used today</span><strong id="usageUsed">—</strong></div>
+    <div class="usage-stat"><span>Daily free allocation</span><strong id="usageAllowance">—</strong></div>
+    <div class="usage-stat"><span>Estimated remaining</span><strong id="usageRemaining">—</strong></div>
+    <div class="usage-stat"><span>Inference requests</span><strong id="usageRequests">—</strong></div>
+  </div>
+  <div class="usage-track" role="progressbar" aria-label="Daily AI neuron usage" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="usageProgress"><div class="usage-fill" id="usageFill"></div></div>
+  <div class="usage-bottom"><span id="usagePercent">Usage: —</span><span id="usageUpdated">Updated: —</span><span id="usageDate">UTC date: —</span></div>
+  <div class="usage-warning" id="usageWarning" role="status">Waiting for usage data…</div>
+  <div class="usage-models"><div class="usage-model-title">Model-wise activity</div><div id="usageModels" class="usage-model-list">No model data yet.</div></div>
+</section>
 <div class="layout"><section class="panel"><div class="panelhead"><h3>01 · IMAGE WORKSPACE</h3><span class="sub" id="imageInfo">No image selected</span></div>
 <div class="stage" id="stage"><div class="empty"><div class="uploadicon">＋</div><h3>Drop your photo here</h3><p>Choose a JPG, PNG or WebP image to start editing.</p><label class="uploadwrap"><span class="primary">Upload photo</span><input id="file" class="filepick" type="file" accept="image/*" aria-label="Choose a photo"></label></div><img id="preview" alt="Photo preview"><span class="canvasnote">LIVE PREVIEW</span></div>
 <div class="actions"><button class="secondary" id="compareBtn" disabled>Hold to compare original</button><button class="secondary" id="resetBtn" disabled>Reset edits</button><button class="secondary" id="clearBtn" disabled>Remove photo</button></div>
 <div class="divider"></div><div class="panelhead"><h3>02 · QUICK LOOKS</h3><span class="sub">One-tap presets</span></div><div class="filters">
 <button class="filter" data-preset="natural"><span>☀️</span>Natural</button><button class="filter" data-preset="cinematic"><span>🎬</span>Cinematic</button><button class="filter" data-preset="warm"><span>🌅</span>Warm</button><button class="filter" data-preset="mono"><span>◐</span>Mono</button><button class="filter" data-preset="forest"><span>🌲</span>Forest</button><button class="filter" data-preset="vivid"><span>💎</span>Vivid</button></div>
 </section>
-<aside class="panel"><div class="panelhead"><h3>03 · PROMPT EDITOR</h3><span class="pill">AI CONNECTOR NOT SET</span></div><textarea class="prompt" id="prompt" placeholder="Describe the look you want… e.g. Make the lighting warm and cinematic, with natural skin tones."></textarea><div class="chips"><button class="chip">Warm golden-hour light</button><button class="chip">Moody forest tones</button><button class="chip">Clean natural portrait</button><button class="chip">Black and white film</button></div>
-<button class="primary wide" id="promptBtn">✦ Apply prompt as local look</button><p class="hint">This first build applies supported visual adjustments locally. It does not yet perform generative AI changes such as outfit or background replacement.</p>
+<aside class="panel"><div class="panelhead"><h3>03 · PROMPT EDITOR</h3><span class="pill" id="aiConnectorStatus">CLOUDFLARE AI CONNECTED</span></div><textarea class="prompt" id="prompt" placeholder="Describe the look you want… e.g. Make the lighting warm and cinematic, with natural skin tones."></textarea><div class="chips"><button class="chip">Warm golden-hour light</button><button class="chip">Moody forest tones</button><button class="chip">Clean natural portrait</button><button class="chip">Black and white film</button></div>
+<button class="primary wide" id="promptBtn">✦ Generate with AI</button><p class="hint">Your prompt is sent to the connected Cloudflare AI model. After generation, you can still use the local adjustments below.</p>
 <div class="divider"></div><div class="panelhead"><h3>04 · FINE ADJUSTMENTS</h3><span class="sub">Live controls</span></div>
 <div class="control"><label>Brightness <output id="brightnessVal">100%</output></label><input type="range" min="50" max="150" value="100" id="brightness"></div>
 <div class="control"><label>Contrast <output id="contrastVal">100%</output></label><input type="range" min="50" max="160" value="100" id="contrast"></div>
@@ -31,21 +69,282 @@
 <div class="footer">AI Photo Studio · Browser prototype · Images are processed locally on your device</div>
 </main>
 <script>
-const $=id=>document.getElementById(id);let original=null,objectUrl=null,activePreset='natural';
-const sliders=['brightness','contrast','saturation','sepia','blur'];const defaults={brightness:100,contrast:100,saturation:100,sepia:0,blur:0};
+const $=id=>document.getElementById(id);
+const API_BASE='https://master-ai-photo-api.agneaditya55.workers.dev';
+const USAGE_URL=API_BASE+'/usage';
+const EDIT_URL=API_BASE+'/image-edit';
+
+let originalImage=null;
+let currentImage=null;
+let selectedFile=null;
+let originalObjectUrl=null;
+let currentObjectUrl=null;
+let activePreset='natural';
+let generating=false;
+
+const sliders=['brightness','contrast','saturation','sepia','blur'];
+const defaults={brightness:100,contrast:100,saturation:100,sepia:0,blur:0};
+
 function setStatus(t){$('status').textContent=t}
 function values(){return Object.fromEntries(sliders.map(k=>[k,+$(k).value]))}
 function filterString(v){return `brightness(${v.brightness}%) contrast(${v.contrast}%) saturate(${v.saturation}%) sepia(${v.sepia}%) blur(${v.blur}px)`}
-function update(){const v=values();sliders.forEach(k=>$(k+'Val').textContent=v[k]+(k==='blur'?'px':'%'));$('preview').style.filter=filterString(v);document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.preset===activePreset));}
-function reset(){Object.entries(defaults).forEach(([k,v])=>$(k).value=v);activePreset='natural';update();setStatus('Edits reset.')}
-function loadFile(file){if(!file)return;if(!file.type.startsWith('image/')){setStatus('Please choose an image file.');return}if(objectUrl)URL.revokeObjectURL(objectUrl);objectUrl=URL.createObjectURL(file);const img=new Image();img.onload=()=>{original=img;$('preview').src=objectUrl;$('stage').classList.add('has-image');$('imageInfo').textContent=`${img.naturalWidth} × ${img.naturalHeight}`;$('compareBtn').disabled=$('resetBtn').disabled=$('clearBtn').disabled=$('downloadBtn').disabled=false;reset();setStatus('Photo ready. Your image is staying in this browser.')};img.onerror=()=>setStatus('Could not open this image. Try another file.');img.src=objectUrl}
-$('file').addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];if(f)loadFile(f);});
+function update(){
+  const v=values();
+  sliders.forEach(k=>$(k+'Val').textContent=v[k]+(k==='blur'?'px':'%'));
+  $('preview').style.filter=filterString(v);
+  document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.preset===activePreset));
+}
+function reset(){
+  Object.entries(defaults).forEach(([k,v])=>$(k).value=v);
+  activePreset='natural';update();setStatus('Edits reset.');
+}
+function loadImageFromUrl(url){
+  return new Promise((resolve,reject)=>{
+    const img=new Image();
+    img.onload=()=>resolve(img);
+    img.onerror=()=>reject(new Error('The image could not be decoded by this browser.'));
+    img.src=url;
+  });
+}
+async function loadFile(file){
+  if(!file)return;
+  if(!file.type.startsWith('image/')){setStatus('Please choose an image file.');return}
+  if(originalObjectUrl)URL.revokeObjectURL(originalObjectUrl);
+  if(currentObjectUrl && currentObjectUrl!==originalObjectUrl)URL.revokeObjectURL(currentObjectUrl);
+  originalObjectUrl=URL.createObjectURL(file);
+  currentObjectUrl=originalObjectUrl;
+  try{
+    const img=await loadImageFromUrl(originalObjectUrl);
+    originalImage=img;currentImage=img;selectedFile=file;
+    $('preview').src=currentObjectUrl;
+    $('stage').classList.add('has-image');
+    $('imageInfo').textContent=`${img.naturalWidth} × ${img.naturalHeight}`;
+    $('compareBtn').disabled=$('resetBtn').disabled=$('clearBtn').disabled=$('downloadBtn').disabled=false;
+    reset();setStatus('Photo ready. Your original image is preserved separately.');
+  }catch(err){setStatus(err.message)}
+}
+$('file').addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];if(f)loadFile(f)});
 sliders.forEach(k=>$(k).addEventListener('input',()=>{activePreset='';update()}));
-document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{if(!original){setStatus('Upload a photo first.');return}const p=b.dataset.preset;activePreset=p;const presets={natural:defaults,cinematic:{brightness:96,contrast:118,saturation:88,sepia:8,blur:0},warm:{brightness:106,contrast:105,saturation:112,sepia:20,blur:0},mono:{brightness:103,contrast:115,saturation:0,sepia:0,blur:0},forest:{brightness:96,contrast:112,saturation:88,sepia:12,blur:0},vivid:{brightness:105,contrast:115,saturation:145,sepia:0,blur:0}};Object.entries(presets[p]).forEach(([k,v])=>$(k).value=v);update();setStatus(p[0].toUpperCase()+p.slice(1)+' look applied.')});
-$('promptBtn').onclick=()=>{if(!original){setStatus('Upload a photo first.');return}const p=$('prompt').value.toLowerCase();if(!p.trim()){setStatus('Write a prompt first.');return}let v={...defaults};if(/warm|golden|sunset|golden.hour/.test(p))v={brightness:106,contrast:105,saturation:112,sepia:20,blur:0};else if(/cinematic|moody|film/.test(p))v={brightness:96,contrast:120,saturation:86,sepia:8,blur:0};else if(/black.?and.?white|monochrome|mono/.test(p))v={brightness:103,contrast:115,saturation:0,sepia:0,blur:0};else if(/forest|green|emerald/.test(p))v={brightness:96,contrast:112,saturation:88,sepia:12,blur:0};else if(/vivid|vibrant|colorful/.test(p))v={brightness:105,contrast:115,saturation:145,sepia:0,blur:0};Object.entries(v).forEach(([k,x])=>$(k).value=x);activePreset='';update();setStatus('Applied the closest built-in local look. Generative AI is not connected yet.')};
-document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{$('prompt').value=b.textContent;$('promptBtn').click()});
-$('compareBtn').onpointerdown=()=>{$('preview').style.filter='none'};$('compareBtn').onpointerup=$('compareBtn').onpointerleave=()=>update();
-$('resetBtn').onclick=reset;$('clearBtn').onclick=()=>{original=null;$('file').value='';$('preview').removeAttribute('src');$('stage').classList.remove('has-image');$('imageInfo').textContent='No image selected';$('compareBtn').disabled=$('resetBtn').disabled=$('clearBtn').disabled=$('downloadBtn').disabled=true;reset();setStatus('Photo removed.')};
-$('downloadBtn').onclick=()=>{if(!original)return;const w=original.naturalWidth,h=original.naturalHeight;const scale=Math.min(1,4096/Math.max(w,h));const c=document.createElement('canvas');c.width=Math.round(w*scale);c.height=Math.round(h*scale);const ctx=c.getContext('2d');const v=values();ctx.filter=filterString(v);ctx.drawImage(original,0,0,c.width,c.height);c.toBlob(blob=>{if(!blob){setStatus('Could not export image.');return}const a=document.createElement('a');const u=URL.createObjectURL(blob);a.href=u;a.download='ai-photo-studio-edit.jpg';a.click();setTimeout(()=>URL.revokeObjectURL(u),1500);setStatus('Edited image saved.')},'image/jpeg',.94)};
-['dragover','dragenter'].forEach(ev=>$('stage').addEventListener(ev,e=>{e.preventDefault();$('stage').style.borderColor='#9b8aff'}));['drop','dragleave'].forEach(ev=>$('stage').addEventListener(ev,e=>{e.preventDefault();$('stage').style.borderColor='';if(ev==='drop')loadFile(e.dataTransfer.files[0])}));
+
+document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{
+  if(!currentImage){setStatus('Upload a photo first.');return}
+  const p=b.dataset.preset;activePreset=p;
+  const presets={
+    natural:defaults,
+    cinematic:{brightness:96,contrast:118,saturation:88,sepia:8,blur:0},
+    warm:{brightness:106,contrast:105,saturation:112,sepia:20,blur:0},
+    mono:{brightness:103,contrast:115,saturation:0,sepia:0,blur:0},
+    forest:{brightness:96,contrast:112,saturation:88,sepia:12,blur:0},
+    vivid:{brightness:105,contrast:115,saturation:145,sepia:0,blur:0}
+  };
+  Object.entries(presets[p]).forEach(([k,v])=>$(k).value=v);
+  update();setStatus(p[0].toUpperCase()+p.slice(1)+' look applied.');
+});
+
+async function generateWithAI(){
+  if(generating)return;
+  if(!selectedFile){setStatus('Please upload a photo first.');return}
+  const prompt=$('prompt').value.trim();
+  if(!prompt){setStatus('Write an editing prompt first.');$('prompt').focus();return}
+
+  generating=true;
+  const btn=$('promptBtn');
+  const oldLabel=btn.textContent;
+  btn.disabled=true;btn.textContent='⏳ Generating…';
+  setStatus('Sending image to Cloudflare AI. Please wait…');
+  try{
+    const formData=new FormData();
+    formData.append('image',selectedFile,selectedFile.name || 'upload-image');
+    formData.append('prompt',prompt);
+    const response=await fetch(EDIT_URL,{method:'POST',body:formData});
+
+    if(!response.ok){
+      let detail='';
+      const contentType=response.headers.get('content-type')||'';
+      try{
+        if(contentType.includes('application/json')){
+          const data=await response.json();
+          detail=data.message||data.error||data.details||JSON.stringify(data);
+        }else{
+          detail=(await response.text()).slice(0,700);
+        }
+      }catch(_){}
+      if(response.status===429 || /4006|daily free allocation|neurons/i.test(detail)){
+        throw new Error(detail || 'Cloudflare AI daily free allocation is exhausted. Try again after the quota resets.');
+      }
+      throw new Error(`AI request failed (HTTP ${response.status}). ${detail || 'The server did not provide an error message.'}`);
+    }
+
+    const contentType=response.headers.get('content-type')||'';
+    if(!contentType.startsWith('image/')){
+      let detail='The server response was not an image.';
+      try{
+        const data=await response.json();
+        detail=data.message||data.error||JSON.stringify(data);
+      }catch(_){}
+      throw new Error(detail);
+    }
+
+    const resultBlob=await response.blob();
+    if(!resultBlob.size)throw new Error('The AI server returned an empty image.');
+    const newUrl=URL.createObjectURL(resultBlob);
+    let generatedImage;
+    try{generatedImage=await loadImageFromUrl(newUrl)}
+    catch(err){URL.revokeObjectURL(newUrl);throw new Error('AI returned an image format that this browser could not open.')}
+
+    if(currentObjectUrl && currentObjectUrl!==originalObjectUrl)URL.revokeObjectURL(currentObjectUrl);
+    currentObjectUrl=newUrl;
+    currentImage=generatedImage;
+    selectedFile=resultBlob; // Subsequent AI edits can build on the latest generated result; originalObjectUrl remains untouched.
+    $('preview').src=currentObjectUrl;
+    $('imageInfo').textContent=`${generatedImage.naturalWidth} × ${generatedImage.naturalHeight} · AI result`;
+    activePreset='';update();
+    setStatus('AI editing completed. Original image is preserved; local adjustments are available.');
+    refreshUsage();
+  }catch(err){
+    setStatus(err.message || 'AI generation failed. Check your connection and try again.');
+  }finally{
+    generating=false;btn.disabled=false;btn.textContent=oldLabel;
+  }
+}
+$('promptBtn').onclick=generateWithAI;
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{
+  $('prompt').value=b.textContent;
+  $('prompt').focus();
+});
+
+function showOriginal(){
+  if(originalObjectUrl && originalImage)$('preview').src=originalObjectUrl;
+}
+function showCurrent(){
+  if(currentObjectUrl && currentImage)$('preview').src=currentObjectUrl;
+  update();
+}
+$('compareBtn').onpointerdown=e=>{if(originalImage){e.preventDefault();showOriginal()}};
+$('compareBtn').onpointerup=showCurrent;
+$('compareBtn').onpointercancel=showCurrent;
+$('compareBtn').onpointerleave=showCurrent;
+
+$('resetBtn').onclick=reset;
+$('clearBtn').onclick=()=>{
+  originalImage=null;currentImage=null;selectedFile=null;
+  if(originalObjectUrl)URL.revokeObjectURL(originalObjectUrl);
+  if(currentObjectUrl && currentObjectUrl!==originalObjectUrl)URL.revokeObjectURL(currentObjectUrl);
+  originalObjectUrl=null;currentObjectUrl=null;
+  $('file').value='';$('preview').removeAttribute('src');$('stage').classList.remove('has-image');
+  $('imageInfo').textContent='No image selected';
+  $('compareBtn').disabled=$('resetBtn').disabled=$('clearBtn').disabled=$('downloadBtn').disabled=true;
+  reset();setStatus('Photo removed.');
+};
+
+$('downloadBtn').onclick=()=>{
+  if(!currentImage)return;
+  const w=currentImage.naturalWidth,h=currentImage.naturalHeight;
+  const c=document.createElement('canvas');c.width=w;c.height=h;
+  const ctx=c.getContext('2d');
+  if(!ctx){setStatus('Could not create an image export canvas.');return}
+  ctx.filter=filterString(values());ctx.drawImage(currentImage,0,0,w,h);
+  c.toBlob(blob=>{
+    if(!blob){setStatus('Could not export image.');return}
+    const a=document.createElement('a');const u=URL.createObjectURL(blob);
+    a.href=u;a.download='master-ai-photo-studio-edit.jpg';a.click();
+    setTimeout(()=>URL.revokeObjectURL(u),1500);setStatus('Edited image saved.');
+  },'image/jpeg',.94);
+};
+
+['dragover','dragenter'].forEach(ev=>$('stage').addEventListener(ev,e=>{
+  e.preventDefault();$('stage').style.borderColor='#9b8aff';
+}));
+['drop','dragleave'].forEach(ev=>$('stage').addEventListener(ev,e=>{
+  e.preventDefault();$('stage').style.borderColor='';
+  if(ev==='drop' && e.dataTransfer.files[0])loadFile(e.dataTransfer.files[0]);
+}));
+
+function numberText(value){
+  if(typeof value!=='number' || !Number.isFinite(value))return null;
+  return new Intl.NumberFormat('en-US',{maximumFractionDigits:2}).format(value);
+}
+function setUsageUnavailable(message='Usage data unavailable'){
+  $('usageUsed').textContent='—';$('usageAllowance').textContent='—';$('usageRemaining').textContent='—';$('usageRequests').textContent='—';
+  $('usagePercent').textContent='Usage: —';$('usageDate').textContent='UTC date: —';
+  $('usageFill').style.width='0%';$('usageProgress').setAttribute('aria-valuenow','0');
+  $('usageState').textContent=message;
+  $('usageWarning').textContent=message;
+  $('usageModels').textContent='No model data available.';
+}
+async function refreshUsage(){
+  const refreshBtn=$('usageRefresh');
+  refreshBtn.disabled=true;
+  try{
+    const response=await fetch(USAGE_URL,{method:'GET',cache:'no-store'});
+    if(!response.ok)throw new Error(`Usage endpoint returned HTTP ${response.status}`);
+    const data=await response.json();
+    if(!data || data.status!=='success')throw new Error('Usage endpoint did not return a successful usage response.');
+
+    const used=typeof data.neuronsUsed==='number' && Number.isFinite(data.neuronsUsed)?data.neuronsUsed:null;
+    const allowance=typeof data.dailyFreeAllowance==='number' && Number.isFinite(data.dailyFreeAllowance)?data.dailyFreeAllowance:null;
+    const remaining=typeof data.estimatedRemaining==='number' && Number.isFinite(data.estimatedRemaining)?data.estimatedRemaining:null;
+    const requests=typeof data.requests==='number' && Number.isFinite(data.requests)?data.requests:null;
+    const percent=typeof data.usagePercent==='number' && Number.isFinite(data.usagePercent)?data.usagePercent:null;
+    const neuronsNotReported=data.usageDataStatus==='neurons_not_reported' || (requests>0 && used===0 && percent===null);
+
+    $('usageUsed').textContent=neuronsNotReported?'Not reported':(used===null?'—':numberText(used));
+    $('usageAllowance').textContent=allowance===null?'—':numberText(allowance);
+    $('usageRemaining').textContent=remaining===null?'Not available':numberText(remaining);
+    $('usageRequests').textContent=requests===null?'—':numberText(requests);
+
+    if(percent===null){
+      $('usagePercent').textContent='Usage: not available';
+      $('usageFill').style.width='0%';
+      $('usageProgress').setAttribute('aria-valuenow','0');
+      $('usageProgress').removeAttribute('aria-valuenow');
+    }else{
+      const visualPercent=Math.max(0,Math.min(100,percent));
+      $('usagePercent').textContent=`${numberText(percent)}% used`;
+      $('usageFill').style.width=visualPercent+'%';
+      $('usageProgress').setAttribute('aria-valuenow',String(Math.round(visualPercent)));
+    }
+
+    $('usageDate').textContent='UTC date: '+(typeof data.dateUTC==='string'&&data.dateUTC?data.dateUTC:'—');
+    $('usageUpdated').textContent='Updated: '+new Date().toLocaleTimeString();
+    $('usageState').textContent='Connected · Cloudflare Worker';
+
+    if(neuronsNotReported){
+      $('usageWarning').textContent=`Cloudflare reported ${requests===null?'some':numberText(requests)} inference requests, but neuron totals were returned as 0. Neuron usage, remaining balance and percentage are therefore unverified; this monitor will not show a false remaining balance.`;
+    }else if(used!==null){
+      $('usageWarning').textContent='Neuron figures shown are the values returned by Cloudflare Analytics. Provider quota counters may be reported separately.';
+    }else{
+      $('usageWarning').textContent='Cloudflare connection is active, but neuron usage data is not available yet.';
+    }
+
+    const models=Array.isArray(data.models)?data.models:[];
+    $('usageModels').innerHTML='';
+    if(models.length){
+      models.forEach(item=>{
+        const row=document.createElement('div');
+        row.className='usage-model-row';
+        const name=document.createElement('span');
+        name.textContent=item.model||'Unknown model';
+        const stats=document.createElement('strong');
+        const modelNeurons=typeof item.neurons==='number'?numberText(item.neurons):'—';
+        const modelRequests=typeof item.requests==='number'?numberText(item.requests):'—';
+        stats.textContent=`${modelNeurons} neurons · ${modelRequests} requests`;
+        row.append(name,stats);
+        $('usageModels').appendChild(row);
+      });
+    }else{
+      $('usageModels').textContent='No model activity returned for this date.';
+    }
+  }catch(err){
+    setUsageUnavailable('Usage data unavailable');
+    $('usageUpdated').textContent='Last checked: '+new Date().toLocaleTimeString();
+    console.warn('Usage monitor:',err);
+  }finally{
+    refreshBtn.disabled=false;
+  }
+}
+$('usageRefresh').addEventListener('click',refreshUsage);
+refreshUsage();
+setInterval(refreshUsage,120000);
 </script></body></html>
+
