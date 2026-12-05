@@ -5,7 +5,9 @@
 <title>AI Photo Studio</title>
 <style>
 :root{--bg:#0b0d12;--panel:#141923;--panel2:#1b2330;--line:#293344;--text:#f4f7fb;--muted:#9aa8ba;--accent:#8b7cff;--accent2:#51d6bd;--radius:18px}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#20203b 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;border:0;color:inherit}.app{max-width:1180px;margin:auto;padding:22px 18px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#9b83ff,#48d7c0);display:grid;place-items:center;color:#111;font-size:22px;font-weight:900}.brand h1{font-size:19px;margin:0;letter-spacing:-.4px}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.pill{border:1px solid #344254;background:#151d29;border-radius:99px;padding:7px 11px;color:#b7c5d5;font-size:11px;white-space:nowrap}.hero{margin:8px 0 20px}.hero h2{font-size:clamp(25px,5vw,38px);letter-spacing:-1.2px;margin:0 0 6px}.hero p{color:var(--muted);margin:0;max-width:680px}.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(300px,.85fr);gap:18px}.panel{background:linear-gradient(180deg,#171e2a,#121720);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:0 18px 50px #0003}.panelhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.panelhead h3{font-size:14px;margin:0}.sub{font-size:11px;color:var(--muted)}.stage{min-height:390px;border:1px dashed #3a4659;border-radius:15px;background:#0c1119;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}.empty{text-align:center;padding:28px;max-width:340px}.uploadicon{width:58px;height:58px;margin:0 auto 13px;border-radius:18px;background:#25243f;display:grid;place-items:center;font-size:27px}.empty h3{margin:0 0 5px;font-size:17px}.empty p{color:var(--muted);font-size:13px;margin:0 0 16px}.primary{background:linear-gradient(110deg,#927cff,#6d83ff);padding:11px 16px;border-radius:12px;font-weight:700;color:white;box-shadow:0 8px 22px #756cff30}.secondary{background:#252f3d;border:1px solid #3a4759;padding:9px 12px;border-radius:10px;color:#e6edf7}.stage img{display:none;max-width:100%;max-height:570px;object-fit:contain}.stage.has-image{border-style:solid}.stage.has-image img{display:block}.stage.has-image .empty{display:none}.canvasnote{position:absolute;bottom:10px;left:10px;background:#090d14cc;border:1px solid #ffffff20;padding:5px 8px;border-radius:8px;color:#c5d0df;font-size:10px;display:none}.stage.has-image .canvasnote{display:block}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.actions button{font-size:12px}.control{margin:15px 0}.control label{display:flex;justify-content:space-between;color:#dbe4ef;font-size:12px;margin-bottom:8px}.control output{color:var(--accent2);font-variant-numeric:tabular-nums}input[type=range]{width:100%;accent-color:#9382ff}.prompt{width:100%;min-height:102px;resize:vertical;background:#0c121b;border:1px solid #354154;border-radius:12px;color:white;padding:12px;outline:none}.prompt:focus{border-color:#9182ff}.hint{color:var(--muted);font-size:11px;margin:7px 0 0}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.chip{background:#222c3a;border:1px solid #354256;color:#dce6f3;padding:7px 10px;border-radius:99px;font-size:11px}.chip:active,.chip.active{border-color:#8c7cff;background:#302b51}.wide{width:100%;margin-top:13px}.status{font-size:11px;color:#aebbd0;margin-top:10px;min-height:18px}.divider{height:1px;background:var(--line);margin:17px 0}.filters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.filter{border:1px solid #354154;background:#101722;border-radius:11px;padding:9px 5px;color:#dce5f0;font-size:11px}.filter.active{border-color:#8c7cff;background:#292544}.filter span{display:block;font-size:19px;margin-bottom:3px}.notice{margin-top:17px;border:1px solid #5b4c2d;background:#292316;border-radius:13px;padding:12px;color:#e8d9b8;font-size:11px}.notice b{color:#ffe6a8}.footer{color:#748196;font-size:10px;text-align:center;margin-top:22px}.filepick{position:absolute!important;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:2}.uploadwrap{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden}.uploadwrap .primary{pointer-events:none}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#20203b 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;border:0;color:inherit}.app{max-width:1180px;margin:auto;padding:22px 18px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#9b83ff,#48d7c0);display:grid;place-items:center;color:#111;font-size:22px;font-weight:900}.brand h1{font-size:19px;margin:0;letter-spacing:-.4px}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.pill{border:1px solid #344254;background:#151d29;border-radius:99px;padding:7px 11px;color:#b7c5d5;font-size:11px;white-space:nowrap}.hero{margin:8px 0 20px}.hero h2{font-size:clamp(25px,5vw,38px);letter-spacing:-1.2px;margin:0 0 6px}.hero p{color:var(--muted);margin:0;max-width:680px}.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(300px,.85fr);gap:18px}.panel{background:linear-gradient(180deg,#171e2a,#121720);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:0 18px 50px #0003}.panelhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.panelhead h3{font-size:14px;margin:0}.sub{font-size:11px;color:var(--muted)}.stage{min-height:390px;border:1px dashed #3a4659;border-radius:15px;background:#0c1119;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}.empty{text-align:center;padding:28px;max-width:340px}.uploadicon{width:58px;height:58px;margin:0 auto 13px;border-radius:18px;background:#25243f;display:grid;place-items:center;font-size:27px}.empty h3{margin:0 0 5px;font-size:17px}.empty p{color:var(--muted);font-size:13px;margin:0 0 16px}.primary{background:linear-gradient(110deg,#927cff,#6d83ff);padding:11px 16px;border-radius:12px;font-weight:700;color:white;box-shadow:0 8px 22px #756cff30}.secondary{background:#252f3d;border:1px solid #3a4759;padding:9px 12px;border-radius:10px;color:#e6edf7}.stage img{display:none;max-width:100%;max-height:570px;object-fit:contain}.stage.has-image{border-style:solid}.stage.has-image img{display:block}.stage.has-image .empty{display:none}.canvasnote{position:absolute;bottom:10px;left:10px;background:#090d14cc;border:1px solid #ffffff20;padding:5px 8px;border-radius:8px;color:#c5d0df;font-size:10px;display:none}.stage.has-image .canvasnote{display:block}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.actions button{font-size:12px}.control{margin:15px 0}.control label{display:flex;justify-content:space-between;color:#dbe4ef;font-size:12px;margin-bottom:8px}.control output{color:var(--accent2);font-variant-numeric:tabular-nums}input[type=range]{width:100%;accent-color:#9382ff}.prompt{width:100%;min-height:102px;resize:vertical;background:#0c121b;border:1px solid #354154;border-radius:12px;color:white;padding:12px;outline:none}.prompt:focus{border-color:#9182ff}.hint{color:var(--muted);font-size:11px;margin:7px 0 0}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.chip{background:#222c3a;border:1px solid #354256;color:#dce6f3;padding:7px 10px;border-radius:99px;font-size:11px}.chip:active,.chip.active{border-color:#8c7cff;background:#302b51}.wide{width:100%;margin-top:13px}.status{font-size:11px;color:#aebbd0;margin-top:10px;min-height:18px}
+.ai-result{display:none;margin-top:12px;padding:12px 13px;border-radius:12px;border:1px solid #7a3c48;background:#2a171d;color:#ffe1e5;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.ai-result.show{display:block}.ai-result.success{border-color:#286b5d;background:#112720;color:#d5fff2}.ai-result h4{font-size:13px;margin:0 0 6px}.ai-result p{margin:4px 0}.ai-result .muted{color:#c4aeb4;font-size:11px}.ai-result.success .muted{color:#a9d7ca}.ai-result pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:7px 0 0;font:11px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;color:inherit}.divider{height:1px;background:var(--line);margin:17px 0}.filters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.filter{border:1px solid #354154;background:#101722;border-radius:11px;padding:9px 5px;color:#dce5f0;font-size:11px}.filter.active{border-color:#8c7cff;background:#292544}.filter span{display:block;font-size:19px;margin-bottom:3px}.notice{margin-top:17px;border:1px solid #5b4c2d;background:#292316;border-radius:13px;padding:12px;color:#e8d9b8;font-size:11px}.notice b{color:#ffe6a8}.footer{color:#748196;font-size:10px;text-align:center;margin-top:22px}.filepick{position:absolute!important;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:2}.uploadwrap{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden}.uploadwrap .primary{pointer-events:none}
 
 .usage-panel{margin:0 0 18px;background:linear-gradient(115deg,#171d2b,#121923);border:1px solid #344052;border-radius:var(--radius);padding:15px 17px;box-shadow:0 12px 35px #0002}
 .usage-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
@@ -56,7 +58,7 @@
 <button class="filter" data-preset="natural"><span>☀️</span>Natural</button><button class="filter" data-preset="cinematic"><span>🎬</span>Cinematic</button><button class="filter" data-preset="warm"><span>🌅</span>Warm</button><button class="filter" data-preset="mono"><span>◐</span>Mono</button><button class="filter" data-preset="forest"><span>🌲</span>Forest</button><button class="filter" data-preset="vivid"><span>💎</span>Vivid</button></div>
 </section>
 <aside class="panel"><div class="panelhead"><h3>03 · PROMPT EDITOR</h3><span class="pill" id="aiConnectorStatus">CLOUDFLARE AI CONNECTED</span></div><textarea class="prompt" id="prompt" placeholder="Describe the look you want… e.g. Make the lighting warm and cinematic, with natural skin tones."></textarea><div class="chips"><button class="chip">Warm golden-hour light</button><button class="chip">Moody forest tones</button><button class="chip">Clean natural portrait</button><button class="chip">Black and white film</button></div>
-<button class="primary wide" id="promptBtn">✦ Generate with AI</button><p class="hint">Your prompt is sent to the connected Cloudflare AI model. After generation, you can still use the local adjustments below.</p>
+<button class="primary wide" id="promptBtn">✦ Generate with AI</button><div id="aiResultBox" class="ai-result" role="status" aria-live="polite"></div><p class="hint">Your prompt is sent to the connected Cloudflare AI model. After generation, you can still use the local adjustments below.</p>
 <div class="divider"></div><div class="panelhead"><h3>04 · FINE ADJUSTMENTS</h3><span class="sub">Live controls</span></div>
 <div class="control"><label>Brightness <output id="brightnessVal">100%</output></label><input type="range" min="50" max="150" value="100" id="brightness"></div>
 <div class="control"><label>Contrast <output id="contrastVal">100%</output></label><input type="range" min="50" max="160" value="100" id="contrast"></div>
@@ -141,68 +143,111 @@ document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{
   update();setStatus(p[0].toUpperCase()+p.slice(1)+' look applied.');
 });
 
+function showAiResult({success=false,title,reason='',status='',stage='',requestId='',duration='',details=''}={}){
+  const box=$('aiResultBox');
+  box.className='ai-result show'+(success?' success':'');
+  box.replaceChildren();
+  const heading=document.createElement('h4');
+  heading.textContent=success?'✓ '+(title||'Image editing completed'):'⚠ '+(title||'Image generation failed');
+  box.appendChild(heading);
+  const addLine=(label,value)=>{
+    if(value===undefined||value===null||value==='')return;
+    const p=document.createElement('p');
+    const strong=document.createElement('strong');strong.textContent=label+': ';
+    p.append(strong,document.createTextNode(String(value)));box.appendChild(p);
+  };
+  addLine('Reason',reason);
+  addLine('HTTP status',status);
+  addLine('Request stage',stage);
+  addLine('Request ID',requestId);
+  addLine('Time',duration);
+  if(details){const pre=document.createElement('pre');pre.textContent=String(details).slice(0,1800);box.appendChild(pre)}
+  const note=document.createElement('p');note.className='muted';
+  note.textContent=success?'Your previous original photo is still preserved.':'Your original photo has been kept. No generated image was applied.';
+  box.appendChild(note);
+  box.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function extractApiError(payload,text){
+  if(payload&&typeof payload==='object'){
+    const parts=[];
+    if(payload.message)parts.push(String(payload.message));
+    if(payload.error)parts.push(typeof payload.error==='string'?payload.error:JSON.stringify(payload.error));
+    if(payload.details)parts.push(typeof payload.details==='string'?payload.details:JSON.stringify(payload.details));
+    if(payload.errors)parts.push(JSON.stringify(payload.errors));
+    return parts.join(' | ')||JSON.stringify(payload);
+  }
+  return (text||'').trim().slice(0,1800)||'The server did not provide an error message.';
+}
 async function generateWithAI(){
   if(generating)return;
-  if(!selectedFile){setStatus('Please upload a photo first.');return}
+  if(!selectedFile){setStatus('Please upload a photo first.');showAiResult({title:'Photo required',reason:'Upload an image before starting AI editing.',stage:'Not sent'});return}
   const prompt=$('prompt').value.trim();
-  if(!prompt){setStatus('Write an editing prompt first.');$('prompt').focus();return}
+  if(!prompt){setStatus('Write an editing prompt first.');$('prompt').focus();showAiResult({title:'Prompt required',reason:'Enter an editing instruction before generating.',stage:'Not sent'});return}
 
   generating=true;
   const btn=$('promptBtn');
   const oldLabel=btn.textContent;
+  const startedAt=Date.now();
   btn.disabled=true;btn.textContent='⏳ Generating…';
-  setStatus('Sending image to Cloudflare AI. Please wait…');
+  $('aiResultBox').className='ai-result show';
+  $('aiResultBox').textContent='Sending your image and prompt to Cloudflare Worker…';
+  setStatus('Request started. Waiting for Cloudflare AI response…');
+  let response=null;
+  let requestStage='Sending request';
   try{
     const formData=new FormData();
     formData.append('image',selectedFile,selectedFile.name || 'upload-image');
     formData.append('prompt',prompt);
-    const response=await fetch(EDIT_URL,{method:'POST',body:formData});
-
+    requestStage='Waiting for Worker response';
+    response=await fetch(EDIT_URL,{method:'POST',body:formData,cache:'no-store'});
+    requestStage='Worker responded';
+    const responseType=response.headers.get('content-type')||'';
+    const requestId=response.headers.get('cf-ray')||response.headers.get('x-request-id')||'';
     if(!response.ok){
-      let detail='';
-      const contentType=response.headers.get('content-type')||'';
-      try{
-        if(contentType.includes('application/json')){
-          const data=await response.json();
-          detail=data.message||data.error||data.details||JSON.stringify(data);
-        }else{
-          detail=(await response.text()).slice(0,700);
-        }
-      }catch(_){}
-      if(response.status===429 || /4006|daily free allocation|neurons/i.test(detail)){
-        throw new Error(detail || 'Cloudflare AI daily free allocation is exhausted. Try again after the quota resets.');
-      }
-      throw new Error(`AI request failed (HTTP ${response.status}). ${detail || 'The server did not provide an error message.'}`);
+      const raw=await response.text();
+      let payload=null;try{payload=JSON.parse(raw)}catch(_){}
+      const reason=extractApiError(payload,raw);
+      const quota=/4006|daily free allocation|neurons|quota/i.test(reason);
+      const title=quota?'Cloudflare AI quota / allocation error':`AI request failed (HTTP ${response.status})`;
+      setStatus(title+'. See details below.');
+      showAiResult({title,reason,status:`${response.status} ${response.statusText||''}`.trim(),stage:'Worker received the request and returned an HTTP error',requestId,duration:`${((Date.now()-startedAt)/1000).toFixed(1)} seconds`,details:raw||reason});
+      return;
     }
-
-    const contentType=response.headers.get('content-type')||'';
-    if(!contentType.startsWith('image/')){
-      let detail='The server response was not an image.';
-      try{
-        const data=await response.json();
-        detail=data.message||data.error||JSON.stringify(data);
-      }catch(_){}
-      throw new Error(detail);
+    if(!responseType.toLowerCase().startsWith('image/')){
+      const raw=await response.text();
+      let payload=null;try{payload=JSON.parse(raw)}catch(_){}
+      const reason=extractApiError(payload,raw)||`Expected an image but received ${responseType||'an unknown content type'}.`;
+      setStatus('AI service returned a response that was not an image.');
+      showAiResult({title:'Unexpected server response',reason,status:`${response.status} ${response.statusText||''}`.trim(),stage:'Worker responded, but did not return an image',requestId,duration:`${((Date.now()-startedAt)/1000).toFixed(1)} seconds`,details:raw});
+      return;
     }
-
+    requestStage='Downloading generated image';
     const resultBlob=await response.blob();
-    if(!resultBlob.size)throw new Error('The AI server returned an empty image.');
+    if(!resultBlob.size)throw new Error('The AI server returned an empty image file.');
     const newUrl=URL.createObjectURL(resultBlob);
     let generatedImage;
     try{generatedImage=await loadImageFromUrl(newUrl)}
-    catch(err){URL.revokeObjectURL(newUrl);throw new Error('AI returned an image format that this browser could not open.')}
+    catch(err){URL.revokeObjectURL(newUrl);throw new Error('The server returned image data, but this browser could not decode it: '+err.message)}
 
     if(currentObjectUrl && currentObjectUrl!==originalObjectUrl)URL.revokeObjectURL(currentObjectUrl);
     currentObjectUrl=newUrl;
     currentImage=generatedImage;
-    selectedFile=resultBlob; // Subsequent AI edits can build on the latest generated result; originalObjectUrl remains untouched.
+    selectedFile=resultBlob;
     $('preview').src=currentObjectUrl;
     $('imageInfo').textContent=`${generatedImage.naturalWidth} × ${generatedImage.naturalHeight} · AI result`;
     activePreset='';update();
-    setStatus('AI editing completed. Original image is preserved; local adjustments are available.');
+    const seconds=((Date.now()-startedAt)/1000).toFixed(1);
+    setStatus('AI editing completed successfully.');
+    showAiResult({success:true,title:'AI image generated successfully',reason:`Output image received (${Math.round(resultBlob.size/1024)} KB).`,status:`${response.status} ${response.statusText||''}`.trim(),stage:'Worker returned an image and browser decoded it',requestId,duration:`${seconds} seconds`});
     refreshUsage();
   }catch(err){
-    setStatus(err.message || 'AI generation failed. Check your connection and try again.');
+    const detail=err&&err.message?err.message:String(err||'Unknown error');
+    const isNetwork=err instanceof TypeError || /failed to fetch|networkerror|load failed/i.test(detail);
+    const title=isNetwork?'Could not read a response from the AI server':'Image generation failed';
+    const reason=isNetwork?detail+' The browser did not receive a readable response. The request may or may not have reached the Worker; check Cloudflare Worker logs to confirm.':detail;
+    setStatus(title+'. See the error details below.');
+    showAiResult({title,reason,status:response?`${response.status} ${response.statusText||''}`.trim():'No HTTP response received',stage:requestStage,duration:`${((Date.now()-startedAt)/1000).toFixed(1)} seconds`});
+    console.error('Master AI Photo Studio generation error:',err);
   }finally{
     generating=false;btn.disabled=false;btn.textContent=oldLabel;
   }
@@ -336,9 +381,11 @@ async function refreshUsage(){
       $('usageModels').textContent='No model activity returned for this date.';
     }
   }catch(err){
-    setUsageUnavailable('Usage data unavailable');
+    const detail = err && err.message ? err.message : String(err || 'Unknown error');
+    setUsageUnavailable('Usage connection failed');
+    $('usageWarning').textContent='Could not load usage data: '+detail+'. Check that the latest Worker is deployed and the API URL is reachable.';
     $('usageUpdated').textContent='Last checked: '+new Date().toLocaleTimeString();
-    console.warn('Usage monitor:',err);
+    console.error('Usage monitor error:',err);
   }finally{
     refreshBtn.disabled=false;
   }
@@ -347,4 +394,3 @@ $('usageRefresh').addEventListener('click',refreshUsage);
 refreshUsage();
 setInterval(refreshUsage,120000);
 </script></body></html>
-
